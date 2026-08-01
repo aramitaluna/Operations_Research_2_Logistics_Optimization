@@ -1,4 +1,4 @@
-# Operations Research II & Logistics Route Optimization (OR Rootiva)
+# Operations Research 2 & Logistics Route Optimization (OR Rootiva)
 Logistics route optimization, demand forecasting (Markov Chain), Shortest Path (Dijkstra), and TSP cassava sourcing (Gurobi MIP) for OR Rootiva.
 
 > **Final Project — Operations Research 2 (Penelitian Operasional 2)**  
